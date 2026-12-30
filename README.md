@@ -1,10 +1,6 @@
-- 👋 Hi, I’m @randrasyah
-- 👀 I’m interested in Data Science & Analytics
-- 🌱 I’m currently learning Pandas & NumPy
-- 💞️ I’m looking to collaborate on projects
-- 📫 hit me up on @rannddra
-
-<!---
-randrasyah/randrasyah is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<a href="https://www.linkedin.com/in/randrasyah/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg" />
+    <img src="./banner-light.svg" width="100%" alt="Fairuz Akhtar Randrasyah. Computer Vision, Knowledge Graph, AI Pipelines. Visit my LinkedIn." />
+  </picture>
+</a>
